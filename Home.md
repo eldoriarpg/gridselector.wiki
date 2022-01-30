@@ -11,10 +11,10 @@ It allows to define grid cluster and select schematics directly from this grid. 
 Make a flat surface or use a flat world
 Use `/sbrg cluster` to open the cluster editor. Configure your cluster and click on create.
 
-# Repairing a cluster
+## Repairing a cluster
 You messed up your floor? Stand inside the cluster and use the `/sbrg cluster repair` command.
 
-# Removing a cluster
+## Removing a cluster
 Use `/sbr cluster remove` while standing inside the cluster.
 
 ## Selecting
