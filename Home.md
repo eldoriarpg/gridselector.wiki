@@ -3,7 +3,7 @@ Welcome to the GridSelector wiki!
 # What is GridSelector
 GridSelector is an Add-On for [Schematic Brush 2.0](https://github.com/eldoriarpg/SchematicBrushReborn).
 
-It allows to define grid worlds and select schematics directly from this grid. As an alternative plot squared worlds can be used.
+It allows to define grid cluster and select schematics directly from this grid. As an alternative plot squared worlds can be used.
 
 # Using Grid Selector
 
